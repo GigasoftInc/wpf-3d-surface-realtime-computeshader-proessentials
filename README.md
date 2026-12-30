@@ -180,6 +180,7 @@ Package restore is automatic on build.
 
 ## Related Examples
 
+- [React real-time 3D surface](https://github.com/GigasoftInc/react-realtime-3d-surface-spectrogram-webgpu-proessentials), the same flight live in the browser, with waves and sound
 - [WPF Quickstart](https://github.com/GigasoftInc/wpf-chart-quickstart-proessentials)
 - [GigaPrime2D WPF — 100 Million Points](https://github.com/GigasoftInc/wpf-chart-fast-100m-points-proessentials)
 - [3D Wellbore Flythrough](https://github.com/GigasoftInc/wpf-3d-surface-wellbore-flythrough-proessentials)
